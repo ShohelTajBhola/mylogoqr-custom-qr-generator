@@ -1,0 +1,1 @@
+# mylogoqr-custom-qr-generator
